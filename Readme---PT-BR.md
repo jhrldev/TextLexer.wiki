@@ -13,7 +13,7 @@ O intuito principal da API é facilitar o processo de análise léxica sem ter g
 
 ## Limitações atuais
 
-** Incompleto **
+**Incompleto**
 
 - Você só pode definir regras para caracteres e não sequencias de texto, para definir para sequencias de texto requer um trabalho um pouco maior, mas nada muito complicado.
 
@@ -25,6 +25,6 @@ O intuito principal da API é facilitar o processo de análise léxica sem ter g
 
 `UnifiedTokenType` - Unificação do `IToken` e `ITokenType` que permite que a mesma classe sirva para definir as regras e a geração do Token, e também seja o próprio Token.
 
-`StructureRule` - ** Incompleta ** Classe na qual determina as regras para a verificação da estrutura dos Tokens, ela deve ser informada em um dos métodos do `IToken`, esta verificação ocorre após o processamento de todos os Tokens, o que faz com que ela somente gere erros caso haja problemas. Ela não irá impedir que você possa obter todos os Tokens, contanto que trate os erros.
+`StructureRule` - **Incompleta** Classe na qual determina as regras para a verificação da estrutura dos Tokens, ela deve ser informada em um dos métodos do `IToken`, esta verificação ocorre após o processamento de todos os Tokens, o que faz com que ela somente gere erros caso haja problemas e não irá impedir que você possa obter todos os Tokens processados, contanto que trate os erros.
 
-** A terminar **
+**A terminar**
