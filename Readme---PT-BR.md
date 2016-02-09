@@ -29,8 +29,8 @@ O intuito principal da API é facilitar o processo de análise léxica sem ter g
 
 `StructureRule` - **Incompleta** Classe na qual determina as regras para a verificação da estrutura dos Tokens, ela deve ser informada em um dos métodos do `IToken`, esta verificação ocorre após o processamento de todos os Tokens, o que faz com que ela somente gere erros caso haja problemas e não irá impedir que você possa obter todos os Tokens processados, contanto que trate os erros.
 
-`SequenceTokenType` - Analisa sequencias de texto, para isto o processador de tokens cria um novo `Iterator` que permite com que a análise de futuro caracteres seja possível sem modificar o `Iterator` atual. Veja a classe para entender melhor seu funcionamento. Adiciona em [`#faded9`](https://github.com/JonathanxD/TextLexer/commit/faded92bbcc05c3c85b500af07a09da50148e1a0)
+`SequenceTokenType` - Analisa sequencias de texto, para isto o processador de tokens cria um novo `Iterator` que permite com que a análise de futuro caracteres seja possível sem modificar o `Iterator` atual. Veja a classe para entender melhor seu funcionamento. Adicionado em [`#faded9`](https://github.com/JonathanxD/TextLexer/commit/faded92bbcc05c3c85b500af07a09da50148e1a0)
 
-`Constructor`- Faz parte da **extensão** do sistema, foi incluído em `[#252f6a]`(https://github.com/JonathanxD/TextLexer/commit/252f6a01a46db0fa4cda4bfa8c780ab55c97b45b), esta classe permite reconstruir os dados a partir dos tokens já gerados, dependendo do construtor todos os dados serão incluídos, até os `IToken` "invisíveis".
+`Constructor`- Faz parte da **extensão** do sistema, foi incluído em [`#252f6a`](https://github.com/JonathanxD/TextLexer/commit/252f6a01a46db0fa4cda4bfa8c780ab55c97b45b), esta classe permite reconstruir os dados a partir dos tokens já gerados, dependendo do construtor todos os dados serão incluídos, até os `IToken` "invisíveis".
 
 **A terminar**
