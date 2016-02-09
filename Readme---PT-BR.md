@@ -31,6 +31,6 @@ O intuito principal da API é facilitar o processo de análise léxica sem ter g
 
 `SequenceTokenType` - Analisa sequencias de texto, para isto o processador de tokens cria um novo `Iterator` que permite com que a análise de futuro caracteres seja possível sem modificar o `Iterator` atual. Veja a classe para entender melhor seu funcionamento. Adicionado em [`#faded9`](https://github.com/JonathanxD/TextLexer/commit/faded92bbcc05c3c85b500af07a09da50148e1a0)
 
-`Constructor`- Faz parte da **extensão** do sistema, foi incluído em [`#252f6a`](https://github.com/JonathanxD/TextLexer/commit/252f6a01a46db0fa4cda4bfa8c780ab55c97b45b), esta classe permite reconstruir os dados a partir dos tokens já gerados, dependendo do construtor todos os dados serão incluídos, até os `IToken` "invisíveis".
+`Constructor`- Faz parte das **[Extensoes padroes](https://github.com/JonathanxD/TextLexer/wiki/Extensoes-padroes)** do sistema, foi incluído em [`#252f6a`](https://github.com/JonathanxD/TextLexer/commit/252f6a01a46db0fa4cda4bfa8c780ab55c97b45b), esta classe permite reconstruir os dados a partir dos tokens já gerados, dependendo do construtor todos os dados serão incluídos, até os `IToken` "invisíveis".
 
 **A terminar**
