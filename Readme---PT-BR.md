@@ -15,7 +15,7 @@ O intuito principal da API é facilitar o processo de análise léxica sem ter g
 
 **Incompleto**
 
-- Análise fraca de estrutura, porém, enquanto não temos um bom analisador você pode criar o seu próprio usando a interface `StructureAnalyzer`.
+- Análise fraca de estrutura, porém, enquanto não desenvolvemos um eficiente você pode criar o seu próprio usando a interface `StructureAnalyzer`.
 
 - ~~Você só pode definir regras para caracteres e não sequencias de texto, para definir para sequencias de texto requer um trabalho um pouco maior, mas nada muito complicado.~~ Adicionado em [`#faded9`](https://github.com/JonathanxD/TextLexer/commit/faded92bbcc05c3c85b500af07a09da50148e1a0)
 
