@@ -1,5 +1,6 @@
 # TextLexer
 API Analisadora Léxica para Java **(Alpha)**
+-- Analisador Sintático em desenvolvimento --
 
 ## O que é um Analisador Léxico
 
